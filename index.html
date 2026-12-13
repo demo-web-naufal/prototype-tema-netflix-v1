@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090909" />
+  <meta name="description" content="Sebuah kisah cinta, satu hari istimewa. Undangan pernikahan digital." />
+  <title>Our Story — Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+
+  <!-- Profile picker: klik salah satu profil untuk membuka undangan -->
+  <section class="profile-screen" id="profileScreen" aria-label="Pilih profil">
+    <div class="profile-brand"><span class="brand-mark">N</span><span>OUR STORY</span></div>
+    <div class="profile-content">
+      <h1>Who's watching?</h1>
+      <p class="profile-subtitle">Sebuah kisah spesial sudah menunggumu.</p>
+      <div class="profiles">
+        <button class="profile-card" data-enter="guest">
+          <span class="profile-avatar avatar-guest">G</span>
+          <span class="profile-name">Tamu Undangan</span>
+        </button>
+        <button class="profile-card" data-enter="couple">
+          <span class="profile-avatar avatar-couple">♥</span>
+          <span class="profile-name">The Couple</span>
+        </button>
+      </div>
+      <p class="profile-hint">Pilih profil untuk memulai</p>
+    </div>
+  </section>
+
+  <main class="app hidden" id="app">
+    <header class="topbar" id="topbar">
+      <a class="brand" href="#home" aria-label="Our Story home"><span class="brand-mark">N</span><span>OUR STORY</span></a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a class="active" href="#home">Home</a>
+        <a href="#moments">Our Moments</a>
+        <a href="#event">The Wedding</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-button" id="soundToggle" aria-label="Aktifkan musik" title="Musik"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13M9 18c0 1.1-1.6 2-3.5 2S2 19.1 2 18s1.6-2 3.5-2S9 16.9 9 18Zm12-2c0 1.1-1.6 2-3.5 2S14 17.1 14 16s1.6-2 3.5-2 3.5.9 3.5 2Z"/></svg></button>
+        <button class="profile-mini" id="profileMini" aria-label="Ganti profil"><span>G</span><i></i></button>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-backdrop"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> A NETFLIX-STYLE WEDDING INVITATION</div>
+        <p class="hero-kicker">THE MOST BEAUTIFUL STORY</p>
+        <h1 class="hero-title"><span>OUR</span><em>FOREVER</em></h1>
+        <div class="hero-meta"><span class="match">98% Match</span><span class="meta-pill">2026</span><span class="meta-pill">Romance</span><span class="meta-pill">♡</span></div>
+        <p class="hero-description">Dua hati, dua cerita, dan satu tujuan yang sama. Sekarang, babak baru kami dimulai. Dengan bahagia, kami mengundangmu menjadi bagian dari hari istimewa ini.</p>
+        <div class="hero-names"><span id="heroBride">Alya</span><b>&</b><span id="heroGroom">Raka</span></div>
+        <div class="hero-buttons">
+          <a href="#event" class="button button-light"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 5 12 7-12 7V5Z"/></svg> Lihat Undangan</a>
+          <button class="button button-glass" id="moreInfo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></svg> Selengkapnya</button>
+        </div>
+      </div>
+      <div class="hero-side-note"><span class="side-line"></span><span>AN ORIGINAL LOVE STORY</span></div>
+      <div class="hero-bottom">
+        <div class="sound-label"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span>ORIGINAL SOUNDTRACK</span></div>
+        <div class="age-rating">SU</div>
+      </div>
+    </section>
+
+    <div class="content-wrap">
+      <section class="continue-section row-section">
+        <div class="section-heading"><h2>Lanjutkan Kisah Kita</h2><span class="section-caption">A story worth remembering</span></div>
+        <a class="continue-card" href="#event">
+          <div class="continue-image"></div>
+          <div class="continue-info"><div class="continue-title">The Day We Say I Do</div><div class="continue-sub">Season 1 · Episode 1 — The Wedding Day</div><div class="progress-track"><span></span></div></div>
+          <span class="continue-play"><svg viewBox="0 0 24 24"><path d="m8 5 12 7-12 7V5Z"/></svg></span>
+        </a>
+      </section>
+
+      <section class="row-section" id="moments">
+        <div class="section-heading"><h2>Because You Are Part of Our Story</h2><span class="section-caption">Pilih cerita untuk mengenal kami lebih dekat</span></div>
+        <div class="poster-row">
+          <button class="poster poster-one" data-modal="story"><span class="poster-number">01</span><span class="poster-copy"><small>THE BEGINNING</small><strong>Awal Sebuah<br />Cerita</strong><i>Our first chapter</i></span><span class="poster-play">▶</span></button>
+          <button class="poster poster-two" data-modal="journey"><span class="poster-number">02</span><span class="poster-copy"><small>THE JOURNEY</small><strong>Berjalan<br />Bersama</strong><i>Every step led to you</i></span><span class="poster-play">▶</span></button>
+          <button class="poster poster-three" data-modal="promise"><span class="poster-number">03</span><span class="poster-copy"><small>THE PROMISE</small><strong>Satu Janji,<br />Selamanya</strong><i>Forever starts here</i></span><span class="poster-play">▶</span></button>
+          <button class="poster poster-four" data-modal="wedding"><span class="poster-number">04</span><span class="poster-copy"><small>THE WEDDING</small><strong>Hari Yang<br />Dinanti</strong><i>Save the date</i></span><span class="poster-play">▶</span></button>
+          <button class="poster poster-five" data-modal="thanks"><span class="poster-number">05</span><span class="poster-copy"><small>THE PEOPLE</small><strong>Orang-Orang<br />Terkasih</strong><i>Made of memories</i></span><span class="poster-play">▶</span></button>
+        </div>
+      </section>
+
+      <section class="event-feature" id="event">
+        <div class="event-image"></div><div class="event-gradient"></div>
+        <div class="event-copy"><span class="red-label">THE MAIN EVENT</span><h2>The Wedding<br /><em>Premiere</em></h2><p>Satu hari untuk merayakan cinta, doa, dan awal perjalanan baru. Kehadiranmu akan menjadi bagian berharga dari cerita kami.</p><div class="event-details"><div><small>DATE</small><strong id="eventDate">12.12.2026</strong></div><div><small>LOCATION</small><strong id="eventLocation">Jakarta, Indonesia</strong></div></div><div class="event-actions"><a class="button button-light" href="#rsvp">Konfirmasi Kehadiran</a><button class="text-button" data-modal="event">Detail Acara <span>↗</span></button></div></div>
+      </section>
+
+      <section class="row-section gallery-section" id="gallery">
+        <div class="section-heading"><h2>More Like This</h2><span class="section-caption">A collection of our favorite frames</span></div>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-a" data-image="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1400&q=85" aria-label="Lihat foto pernikahan 1"></button>
+          <button class="gallery-item gallery-b" data-image="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1400&q=85" aria-label="Lihat foto pernikahan 2"></button>
+          <button class="gallery-item gallery-c" data-image="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1400&q=85" aria-label="Lihat foto pernikahan 3"></button>
+          <button class="gallery-item gallery-d" data-image="https://images.unsplash.com/photo-1465495976277-4387d4b0e4a6?auto=format&fit=crop&w=1400&q=85" aria-label="Lihat foto pernikahan 4"></button>
+        </div>
+      </section>
+
+      <section class="rsvp-section" id="rsvp">
+        <div class="rsvp-copy"><span class="red-label">YOUR INVITATION</span><h2>Will you be<br /><em>there?</em></h2><p>Jadilah bagian dari episode paling istimewa dalam hidup kami. Mohon konfirmasi kehadiran melalui formulir di samping.</p><div class="rsvp-note">WITH LOVE, <strong id="signatureNames">ALYA & RAKA</strong></div></div>
+        <form class="rsvp-form" id="rsvpForm">
+          <div class="form-heading"><span>01 / RSVP</span><h3>Konfirmasi Kehadiran</h3><p>We saved a seat for you.</p></div>
+          <label>Nama lengkap<input type="text" name="name" placeholder="Masukkan nama kamu" required maxlength="80" /></label>
+          <label>Nomor WhatsApp <small>(opsional)</small><input type="tel" name="phone" placeholder="08xxxxxxxxxx" maxlength="20" /></label>
+          <label>Konfirmasi kehadiran<select name="attendance" required><option value="" disabled selected>Pilih jawaban</option><option value="Hadir">Dengan senang hati, saya hadir</option><option value="Tidak hadir">Maaf, belum bisa hadir</option></select></label>
+          <label>Jumlah tamu<select name="guests"><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option></select></label>
+          <label class="full-field">Pesan & doa<textarea name="message" rows="3" placeholder="Tuliskan doa terbaik untuk kami..."></textarea></label>
+          <button class="button button-red submit-button" type="submit">Kirim Konfirmasi <span>→</span></button>
+          <p class="form-feedback" id="formFeedback" role="status"></p>
+        </form>
+      </section>
+
+      <section class="closing-section">
+        <span class="closing-overline">THE END IS JUST THE BEGINNING</span>
+        <h2>To be continued,<br /><em>forever.</em></h2>
+        <p>Terima kasih telah menjadi bagian dari cerita kami.</p>
+        <div class="closing-names" id="closingNames">Alya <i>&</i> Raka</div>
+        <div class="closing-date" id="closingDate">12 · 12 · 2026</div>
+      </section>
+    </div>
+
+    <footer class="footer"><div class="footer-brand"><span class="brand-mark">N</span> OUR STORY</div><p>Made with love. A little story, a lifetime promise.</p><span>© 2026 OUR STORY WEDDING INVITATION</span></footer>
+  </main>
+
+  <!-- Detail modal -->
+  <div class="modal" id="detailModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" data-close="true" aria-label="Tutup">×</button>
+      <div class="modal-cover" id="modalCover"></div>
+      <div class="modal-body"><span class="red-label" id="modalEyebrow">OUR STORY</span><h2 id="modalTitle">A Story to Remember</h2><p id="modalText"></p><div class="modal-extra" id="modalExtra"></div></div>
+    </article>
+  </div>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button class="lightbox-close" data-lightbox-close="true" aria-label="Tutup foto">×</button><img id="lightboxImage" alt="Foto galeri pernikahan" /></div>
+  <div class="toast" id="toast" role="status"></div>
+  <audio id="backgroundAudio" loop preload="none"></audio>
+  <script src="script.js"></script>
+</body>
+</html>
